@@ -1,1 +1,0 @@
-Welcome to the mupen64plus-core wiki!
