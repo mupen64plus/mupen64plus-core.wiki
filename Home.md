@@ -2,4 +2,4 @@
 
 The Mupen64Plus Wiki has been moved to our own domain, at:
 
-[[http://www.mupen64plus.org/wiki|mupen64plus.org]]
+[mupen64plus.org](http://www.mupen64plus.org/wiki)
