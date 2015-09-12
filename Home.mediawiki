@@ -1,5 +1,5 @@
-= Mupen64Plus v2.0 API =
+= Mupen64Plus v2.0 Wiki =
 
-The interface between Mupen64Plus and its compatible plugins is (slightly) different from other N64 emulators. The new API is described in detail in the documentation here
+The Mupen64Plus Wiki has been moved to our own domain, at:
 
-[[Mupen64Plus v2.0 Core API v1.0|Mupen64Plus v2.0 API]]
+[[http://www.mupen64plus.org/wiki|mupen64plus.org]]
